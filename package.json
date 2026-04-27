@@ -1,0 +1,14 @@
+﻿{
+  "name": "com.billiotgames.joystick",
+  "version": "1.0.0",
+  "displayName": "Joystick",
+  "description": "Mobile Joystick 입력을 할 수 있는 패키지",
+  "unity": "6000.2",
+  "author": {
+    "name": "Billiot Games",
+    "url": "https://github.com/Sanghun2/Joystick"
+  },
+  "keywords": [
+    "Joystick"
+  ]
+}
