@@ -10,11 +10,17 @@ namespace BilliotGames
         public abstract float LerpSpeed(float maxSpeed, float moveDist);
 
         private void Reset() {
-            var targetJoystick = GetComponent<JoystickBase>();
-            if (targetJoystick.SpeedLerp != null) {                
-                DestroyImmediate(targetJoystick.SpeedLerp);
-            }
-            targetJoystick.SpeedLerp = this;
+            var joystick = GetComponent<JoystickBase>();
+            if (joystick.SpeedLerp != null && joystick.SpeedLerp != this)
+                DestroyImmediate(joystick.SpeedLerp);
+            joystick.SpeedLerp = this;
+        }
+
+        private void Awake() {
+            var joystick = GetComponent<JoystickBase>();
+            if (joystick.SpeedLerp != null && joystick.SpeedLerp != this)
+                Destroy(joystick.SpeedLerp);
+            joystick.SpeedLerp = this;
         }
     }
 }

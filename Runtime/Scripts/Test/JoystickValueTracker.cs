@@ -13,6 +13,9 @@ namespace BilliotGames
         private void OnEnable() {
             if (targetJoystick == null) {
                 targetJoystick = FindAnyObjectByType<JoystickBase>();
+                if (targetJoystick == null) {
+                    Debug.LogError("JoystickBase가 Scene에 존재하지 않음");
+                }
             }
             if (targetJoystick != null) {
                 targetJoystick.OnDirectionChanged -= LogVector;

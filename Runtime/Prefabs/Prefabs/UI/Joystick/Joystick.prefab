@@ -125,7 +125,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 449b16b210571a3419ff3a2ace9374a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  radiusFactor: 2.2
+  _speedLerp: {fileID: 0}
+  maxSpeed: 100
+  cursorMaxRadius: 87.3
+  moveIgnoreThreshold: 34.3
   contentObj: {fileID: 2885536578463020754}
   frame: {fileID: 5249976659966304155}
   cursor: {fileID: 7994269672360049989}
