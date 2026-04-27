@@ -7,7 +7,6 @@ namespace BilliotGames
     [DisallowMultipleComponent]
     public abstract class JoystickBase : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
     {
-        public float MaxSpeed => maxSpeed;
         public SpeedLerpBase SpeedLerp
         {
             get => _speedLerp;
@@ -19,7 +18,6 @@ namespace BilliotGames
 
 
         [SerializeField] protected SpeedLerpBase _speedLerp;
-        [SerializeField] protected float maxSpeed = 100;
         protected bool _isInit;
 
 #pragma warning disable CS0067

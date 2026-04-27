@@ -53,7 +53,7 @@ namespace BilliotGames
 
             // 입력 세기: ignore 이후 0~1 정규화
             float moveDist = Mathf.Clamp01((rawDist - moveIgnoreThreshold) / cursorMaxRadius);
-            OnDirectionChanged?.Invoke(moveUnitDir * SpeedLerp.LerpSpeed(maxSpeed, moveDist));
+            OnDirectionChanged?.Invoke(moveUnitDir * SpeedLerp.LerpSpeed(1, moveDist));
         }
         public override void OnPointerUp(PointerEventData eventData) {
             contentObj.SetActive(false);

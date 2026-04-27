@@ -126,7 +126,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _speedLerp: {fileID: 0}
-  maxSpeed: 100
+  maxSpeed: 8
   cursorMaxRadius: 87.3
   moveIgnoreThreshold: 34.3
   contentObj: {fileID: 2885536578463020754}

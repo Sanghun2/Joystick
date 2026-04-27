@@ -32,7 +32,7 @@ namespace BilliotGames
         private void LogVector(Vector2 vector) {
             var mag = vector.magnitude;
             vectorText.SetText("({0},{1}) mag? {2}", vector.x, vector.y, mag);
-            fillUI.fillAmount = mag / targetJoystick.MaxSpeed;
+            fillUI.fillAmount = mag / 1;
         }
     }
 }
