@@ -9,7 +9,13 @@ namespace BilliotGames
     {
         public SpeedLerpBase SpeedLerp
         {
-            get => _speedLerp;
+            get
+            {
+                if (_speedLerp == null) {
+                    _speedLerp = gameObject.AddComponent<LinearSpeedLerp>();
+                }
+                return _speedLerp;
+            }
             set
             {
                 _speedLerp = value;
