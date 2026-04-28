@@ -12,7 +12,8 @@ namespace BilliotGames
             get
             {
                 if (_speedLerp == null) {
-                    _speedLerp = gameObject.AddComponent<LinearSpeedLerp>();
+                    _speedLerp = gameObject.GetComponent<LinearSpeedLerp>()
+                         ?? gameObject.AddComponent<LinearSpeedLerp>();
                 }
                 return _speedLerp;
             }
